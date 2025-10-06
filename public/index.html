@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OEC CURRENCY MANAGEMENT SYSTEM</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Ponomar&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Saira&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+
+
+  <div class="logo-container">
+    
+  <div style="position: absolute; top: 20px; left: 20px; width: 350px; height: 200px;" class="glossy-containe">
+    <img class="logo" src="OEC Logo .jpg" alt="" style="width: 200px; height: 95px;">
+  </div>     
+  </div>
+  
+<!-- 
+  <button id="logoutBtn" class="logout-button">Exit</button> -->
+
+  <div class="login-container">
+    <h2 style="color: rgb(0, 0, 0); font-family: 'Saira', sans-serif; font-weight: bolder;">OEC CURRENCY MANAGEMENT SYSTEM</h2>
+
+
+
+ 
+    <form id="loginForm">
+      <h1 style="font-family: 'Saira', sans-serif;">Login</h1>
+      <label style="font-family: 'Saira', sans-serif; font-weight: bold;" for="username">Username:</label>
+      <input type="text" id="username" name="username" style="font-family: 'Saira', sans-serif;" required>
+      <label style="font-family: 'Saira', sans-serif;font-weight: bold; " for="password">Password:</label>
+      <input type="password" id="password" name="password" style="font-family: 'Saira', sans-serif;" required>
+      <button style="font-family: 'Saira', sans-serif;" type="submit" class="login">Login</button>
+      <p id="message"></p>
+    </form>
+  </div>
+
+
+
+  
+  <!-- Ensure index.js is loaded last -->
+  <script src="index.js">
+    const { ipcRenderer } = require('electron');
+
+// Call this function to trigger portrait mode rotation
+function rotateToPortrait() {
+  ipcRenderer.send('rotate-to-portrait');
+}
+
+  </script>  <!-- This runs in the renderer process -->
+</body>
+</html>
